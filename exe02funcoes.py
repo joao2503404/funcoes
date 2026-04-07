@@ -1,5 +1,7 @@
 def soma_imposto(valorcompra, juros):
-    ValorFinal = valorcompra + (juros * 100)
+    CompraJuros = valorcompra * (juros / 100)
+
+    ValorFinal = valorcompra + CompraJuros
     
     return ValorFinal
 
